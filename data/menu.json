@@ -1,0 +1,30 @@
+{
+  "categories": [
+    {
+      "category": "Expedition Vehicles",
+      "insertBefore": "Vehicle Hangar",
+      "entries": [
+        {
+          "piece": "mod:vehicles-rover",
+          "name": "Expedition Rover",
+          "like": "#57",
+          "description": "Two-seat open-frame rover with roof lamps. A little faster and grippier than the standard rover. Headlights at night, 39 storage slots, charges in the Vehicle Hangar. Costs the same as the rover."
+        },
+        {
+          "piece": "mod:vehicles-truck",
+          "name": "Cargo Truck",
+          "like": "#57",
+          "costScale": 1.5,
+          "description": "Heavy two-seat truck with a big cargo box: 120 storage slots. Slow, steady and loud. Costs 1.5x a rover."
+        },
+        {
+          "piece": "mod:vehicles-hover",
+          "name": "Hover Bike",
+          "like": "#57",
+          "costScale": 1.25,
+          "description": "Fast, light twin-nacelle bike for a rider and a passenger. Glides over calm water. 15 storage slots. Costs 1.25x a rover."
+        }
+      ]
+    }
+  ]
+}

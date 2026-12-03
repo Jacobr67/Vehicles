@@ -1,0 +1,25 @@
+{
+  "id": "vehicles",
+  "name": "Expedition Vehicles",
+  "version": "1.1.0",
+  "author": "Jacob Rasmussen",
+  "description": "Three new vehicles in the Vehicles tab: Expedition Rover, Cargo Truck and Hover Bike, with their own engine sounds, handling, seats and storage, plus a speed readout while you drive.",
+  "loaderApi": 4,
+  "minLoaderVersion": "0.9.0",
+  "singleplayerOnly": true,
+  "gameBuild": [
+    "be41d0ea44900656b1d3a60fe7a11c987a99dfae6a1a53f04749ef7200669d46"
+  ],
+  "entrypoint": "vehicles.VehiclesMod",
+  "data": {
+    "models": [
+      "data/models"
+    ],
+    "descriptors": [
+      "data/descriptors"
+    ],
+    "menu": [
+      "data/menu.json"
+    ]
+  }
+}
